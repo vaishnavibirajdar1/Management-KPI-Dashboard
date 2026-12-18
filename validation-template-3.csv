@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Net sales (Region=All, Month=All) = 699180 (Task 02)",699180,PASS,Net Sales card with both filters set to All
+T02,Missing or empty input,0 missing date or unit_price values after cleaning,0 missing; 17 rows removed during cleaning,PASS,Rows with invalid dates or missing prices dropped before KPIs
+T03,Constraint violation,"0 rows with quantity<=0, price<=0, negative cost or returned not in 0/1",0 invalid rows; 0 invalid returned flags,PASS,Constraint check on cleaned data
+T04,Filter reconciliation,Sum of all regions = total net sales,699180,PASS,Regional comparison chart totals vs Net Sales card
